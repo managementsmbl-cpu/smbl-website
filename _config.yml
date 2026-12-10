@@ -1,0 +1,4 @@
+# GitHub Pages (Jekyll): diese Dateien nicht ausliefern. Ordner mit _ (z. B. _build) liefert Jekyll ohnehin nicht aus.
+# Nicht durch eine .nojekyll-Datei ersetzen, sonst wird _build/ öffentlich ausgeliefert.
+exclude:
+  - GOLIVE.md
