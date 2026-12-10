@@ -7,6 +7,7 @@
 @cta_text: Jetzt anfragen
 @bodyclass: has-sticky
 ---
+<!--STD:sie-fahrschule-->
 <section class="hero">
   <div class="wrap hero__grid">
     <div>
@@ -20,7 +21,7 @@
       <p class="hero__meta"><span><span class="rec" aria-hidden="true"></span>Sie filmen nichts</span><span>Einbau 30 bis 45 Minuten</span><span>Kein Vertrag für die Testwoche</span></p>
     </div>
     <div class="hero__media">
-      <div class="frame" role="img" aria-label="Platzhalter für ein Video von Jan im Fahrschulauto">
+      <div class="frame" role="img" aria-label="Platzhalter für ein Video: Jan erklärt die Testwoche im Fahrschulauto">
         <div class="hud"><span class="hud__rec"><span class="rec"></span>REC <span data-tc="65">00:01:05</span></span><span>CAM 02 · Innen</span></div>
         <span class="frame__corner frame__corner--tl"></span><span class="frame__corner frame__corner--tr"></span><span class="frame__corner frame__corner--bl"></span><span class="frame__corner frame__corner--br"></span>
         <div class="frame__ph"><span>Video folgt · Jan erklärt die Testwoche im Auto, 45 Sekunden</span></div>
@@ -57,6 +58,7 @@
     <div>
       <p class="lead">Unser bestes Fahrschul-Reel lief auf 1,8 Millionen Aufrufe. Den Namen der Fahrschule dürfen wir nicht nennen.</p>
       <p style="color:#d9d5ce;margin:18px 0 0;max-width:52ch">Deshalb vergeben wir kostenlose Testwochen an Fahrschulen in Oberfranken und der Oberpfalz. Im Gegenzug wünschen wir uns ehrliches Feedback und, wenn Ihnen das Ergebnis gefällt, eine Referenz mit Ihrem Namen.</p>
+      <!--STD:gebietsschutz-->
       <div class="facts">
         <div><b class="num">1,8 Mio.</b><span>Aufrufe, Spitzen-Reel</span></div>
         <div><b class="num">0 €</b><span>für die Testwoche</span></div>
@@ -98,8 +100,9 @@
 <section class="sec" aria-labelledby="h-jan">
   <div class="wrap split">
     <div class="split__media" style="max-width:420px;width:100%">
-      <div class="frame frame--43" role="img" aria-label="Platzhalter für ein Porträt von Jan-Herbert Linz">
+      <div class="frame frame--43" role="img" aria-label="Jan-Herbert Linz neben dem Fahrschulauto">
         <div class="hud"><span>Ihr Ansprechpartner</span><span>4:5</span></div>
+        <!--STD:foto-jan--><!--FOTO:jan-fahrschulauto|Jan-Herbert Linz im Fahrschulauto-->
         <div class="frame__ph"><span>Foto folgt · Jan neben dem Fahrschulauto</span></div>
       </div>
     </div>
@@ -153,11 +156,11 @@
           </div>
         </fieldset>
         <label class="field"><span>Instagram oder Website <small>(optional)</small></span><input class="input" name="profil" data-label="Instagram oder Website"></label>
-        <label class="hp" aria-hidden="true">Bitte leer lassen<input tabindex="-1" autocomplete="off" name="website"></label>
+        <label class="hp" aria-hidden="true">Bitte leer lassen<input tabindex="-1" autocomplete="off" name="_gotcha"></label>
         <label class="consent"><input type="checkbox" required><span>Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen. Meine Angaben werden nur für die Rückmeldung genutzt.</span></label>
         <div><button class="btn" type="submit">Anfrage vorbereiten <span class="arr" aria-hidden="true">→</span></button></div>
-        <p class="form__note">Beim Absenden öffnet sich Ihr Mailprogramm mit der fertigen Nachricht an info@smblmedia.com. Diese Seite speichert nichts.</p>
-        <p class="form__note form__ok" hidden>Ihr Mailprogramm sollte sich geöffnet haben. Wenn nicht, schreiben Sie direkt an info@smblmedia.com.</p>
+        <p class="form__note" data-form-note>Beim Absenden öffnet sich Ihr Mailprogramm mit der fertigen Nachricht an info@smblmedia.com.</p>
+        <p class="form__note form__ok" role="status" hidden></p>
       </form>
       <div>
         <div class="box">

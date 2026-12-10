@@ -13,11 +13,15 @@
 <meta property="og:description" content="Eine Woche Dashcam im Fahrschulauto, ein fertiges Reel, für Sie kostenlos. Ihr Fahrlehrer fährt wie immer. Danach entscheiden Sie. Für Fahrschulen in Oberfranken und der Oberpfalz.">
 <meta property="og:url" content="https://www.smblmedia.com/testwoche.html">
 <meta property="og:image" content="https://www.smblmedia.com/assets/og-fahrschulen.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SMBL Fahrschulen: Mehr Fahrschüler. Und endlich wieder Fahrlehrer.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F4F2EE">
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body class="has-sticky">
@@ -25,9 +29,9 @@
 <header class="hdr">
   <div class="wrap hdr__in">
     <a class="brand" href="index.html" aria-label="SMBL Startseite"><span class="rec" aria-hidden="true"></span>SMBL<small>Fahrschulen</small></a>
-    <nav class="nav" aria-label="Hauptnavigation"><a href="fahrschulen.html" aria-current="page">Fahrschulen</a><a href="index.html#leistungen">Leistungen</a><a href="index.html#arbeiten">Arbeiten</a><a href="ueber-uns.html">Über SMBL</a><a href="index.html#kontakt">Kontakt</a><a class="nav__cta" href="#anfrage">Jetzt anfragen →</a></nav>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation"><a href="fahrschulen.html" aria-current="page">Fahrschulen</a><a href="index.html#leistungen">Leistungen</a><a href="index.html#arbeiten">Arbeiten</a><a href="ueber-uns.html">Über SMBL</a><a href="index.html#kontakt">Kontakt</a><a class="nav__cta" href="#anfrage">Jetzt anfragen →</a></nav>
     <a class="btn btn--sm" href="#anfrage">Jetzt anfragen <span class="arr" aria-hidden="true">→</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-label="Menü öffnen">Menü</button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
   </div>
 </header>
 <main id="main">
@@ -44,7 +48,7 @@
       <p class="hero__meta"><span><span class="rec" aria-hidden="true"></span>Sie filmen nichts</span><span>Einbau 30 bis 45 Minuten</span><span>Kein Vertrag für die Testwoche</span></p>
     </div>
     <div class="hero__media">
-      <div class="frame" role="img" aria-label="Platzhalter für ein Video von Jan im Fahrschulauto">
+      <div class="frame" role="img" aria-label="Platzhalter für ein Video: Jan erklärt die Testwoche im Fahrschulauto">
         <div class="hud"><span class="hud__rec"><span class="rec"></span>REC <span data-tc="65">00:01:05</span></span><span>CAM 02 · Innen</span></div>
         <span class="frame__corner frame__corner--tl"></span><span class="frame__corner frame__corner--tr"></span><span class="frame__corner frame__corner--bl"></span><span class="frame__corner frame__corner--br"></span>
         <div class="frame__ph"><span>Video folgt · Jan erklärt die Testwoche im Auto, 45 Sekunden</span></div>
@@ -122,9 +126,9 @@
 <section class="sec" aria-labelledby="h-jan">
   <div class="wrap split">
     <div class="split__media" style="max-width:420px;width:100%">
-      <div class="frame frame--43" role="img" aria-label="Platzhalter für ein Porträt von Jan-Herbert Linz">
+      <div class="frame frame--43" role="img" aria-label="Jan-Herbert Linz neben dem Fahrschulauto">
         <div class="hud"><span>Ihr Ansprechpartner</span><span>4:5</span></div>
-        <div class="frame__ph"><span>Foto folgt · Jan neben dem Fahrschulauto</span></div>
+<div class="frame__ph"><span>Foto folgt · Jan neben dem Fahrschulauto</span></div>
       </div>
     </div>
     <div>
@@ -177,11 +181,11 @@
           </div>
         </fieldset>
         <label class="field"><span>Instagram oder Website <small>(optional)</small></span><input class="input" name="profil" data-label="Instagram oder Website"></label>
-        <label class="hp" aria-hidden="true">Bitte leer lassen<input tabindex="-1" autocomplete="off" name="website"></label>
+        <label class="hp" aria-hidden="true">Bitte leer lassen<input tabindex="-1" autocomplete="off" name="_gotcha"></label>
         <label class="consent"><input type="checkbox" required><span>Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen. Meine Angaben werden nur für die Rückmeldung genutzt.</span></label>
         <div><button class="btn" type="submit">Anfrage vorbereiten <span class="arr" aria-hidden="true">→</span></button></div>
-        <p class="form__note">Beim Absenden öffnet sich Ihr Mailprogramm mit der fertigen Nachricht an info@smblmedia.com. Diese Seite speichert nichts.</p>
-        <p class="form__note form__ok" hidden>Ihr Mailprogramm sollte sich geöffnet haben. Wenn nicht, schreiben Sie direkt an info@smblmedia.com.</p>
+        <p class="form__note" data-form-note>Beim Absenden öffnet sich Ihr Mailprogramm mit der fertigen Nachricht an info@smblmedia.com.</p>
+        <p class="form__note form__ok" role="status" hidden></p>
       </form>
       <div>
         <div class="box">
@@ -245,6 +249,7 @@
     </div>
   </div>
 </footer>
+<script src="assets/config.js" defer></script>
 <script src="assets/site.js" defer></script>
 </body>
 </html>

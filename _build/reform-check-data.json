@@ -1,0 +1,178 @@
+{
+ "quelle": "~/SMBL_Video/akquise/reform-check/index.html",
+ "stand": "2026-12-10",
+ "areas": [
+  {
+   "k": "g",
+   "n": "Google-Profil",
+   "items": [
+    {
+     "check": "Mindestens 4,5 Sterne",
+     "fix": "Zufriedene Schüler um eine Bewertung bitten",
+     "text": "Nach jeder bestandenen Prüfung den Bewertungslink per WhatsApp schicken, noch am selben Tag. Ohne Gegenleistung, das ist wichtig."
+    },
+    {
+     "check": "Mindestens 50 Bewertungen",
+     "fix": "Bewertungslink als QR-Code ins Auto und ins Büro",
+     "text": "Einmal im Google-Profil den Link erstellen, als QR-Code ausdrucken und an Handschuhfach und Empfang kleben. Kostet zehn Minuten."
+    },
+    {
+     "check": "Neue Bewertung in den letzten 90 Tagen",
+     "fix": "Bewertungen regelmäßig statt auf einmal",
+     "text": "Interessenten achten auf aktuelle Bewertungen. Lieber jede Woche eine als zehn auf einmal im Frühjahr."
+    },
+    {
+     "check": "Auf Bewertungen wird geantwortet",
+     "fix": "Auf jede Bewertung antworten",
+     "text": "Zwei Sätze reichen, auch bei fünf Sternen. Bei Kritik ruhig und sachlich bleiben, das liest jeder Interessent mit."
+    },
+    {
+     "check": "Echte Fotos und Theoriezeiten im Profil",
+     "fix": "Profil mit echten Fotos und Theoriezeiten füllen",
+     "text": "Fotos von Team, Autos und Theorieraum hochladen und die Theoriezeiten eintragen. Wer sucht, will sehen, bei wem er landet."
+    }
+   ]
+  },
+  {
+   "k": "s",
+   "n": "Instagram und TikTok",
+   "items": [
+    {
+     "check": "Letzter Beitrag jünger als 14 Tage",
+     "fix": "Ein fester Posting-Tag pro Woche",
+     "text": "Ein festes Datum pro Woche, an dem ein Beitrag rausgeht. Regelmäßig schlägt viel. Ein eingeschlafenes Profil wirkt wie eine geschlossene Fahrschule."
+    },
+    {
+     "check": "Mehr als die Hälfte der letzten 9 Beiträge sind Videos",
+     "fix": "Videos statt nur Bestanden-Fotos",
+     "text": "Bestanden-Fotos freuen die Schüler, neue Leute erreichen sie kaum. Ein kurzes Video aus dem Auto erreicht die, die Sie noch nicht kennen."
+    },
+    {
+     "check": "Fahrlehrer sind mit Gesicht zu sehen",
+     "fix": "Ihre Fahrlehrer zeigen",
+     "text": "17-Jährige wählen eine Person, keine Firma. Stellen Sie jeden Fahrlehrer in einem Video von 15 Sekunden vor."
+    },
+    {
+     "check": "Videos beginnen mit einer Frage oder Situation",
+     "fix": "Mit einer Frage starten",
+     "text": "Die erste Sekunde entscheidet. „Was würdest du hier machen?“ auf dem Bild einer Kreuzung schlägt jedes Logo-Intro."
+    },
+    {
+     "check": "Link zur Anmeldung in der Bio",
+     "fix": "Anmelde-Link in die Bio",
+     "text": "Ein Link, der direkt zu Anmeldung oder Kontakt führt. Am besten mit eigener Kennung, damit Sie sehen, wer über Instagram kommt."
+    }
+   ]
+  },
+  {
+   "k": "w",
+   "n": "Website und Anmeldung",
+   "items": [
+    {
+     "check": "Online-Anmeldung oder Anfrageformular",
+     "fix": "Anmeldung mit einem Klick",
+     "text": "Ein Formular mit Name, Telefon und Wunschklasse reicht. Wer abends um 22 Uhr sucht, ruft nicht mehr an."
+    },
+    {
+     "check": "Am Handy gut lesbar und schnell",
+     "fix": "Website am Handy prüfen",
+     "text": "Öffnen Sie Ihre Seite am Handy: Finden Sie Telefon und Anmeldung in fünf Sekunden? Wenn nicht, gehört beides nach oben."
+    },
+    {
+     "check": "Klassen und Ablauf verständlich erklärt",
+     "fix": "Ablauf in fünf Schritten erklären",
+     "text": "Von der Anmeldung bis zur Prüfung, in einfachen Worten. Das beantwortet die Fragen, die Eltern sonst am Telefon stellen."
+    },
+    {
+     "check": "Kontakt mit einem Tipp (Telefon oder WhatsApp)",
+     "fix": "Kontakt anklickbar machen",
+     "text": "Die Telefonnummer als Link, damit sie am Handy direkt wählt. Wenn Sie WhatsApp anbieten, dann mit festen Antwortzeiten."
+    },
+    {
+     "check": "Karriereseite für Fahrlehrer",
+     "fix": "Eine Karriereseite mit Gesicht",
+     "text": "Wenn Sie Fahrlehrer suchen: eine Seite mit Teamfoto, was Sie bieten und einem Ansprechpartner. Bewerber prüfen Sie so genau wie Schüler."
+    }
+   ]
+  },
+  {
+   "k": "r",
+   "n": "Reform-Bereitschaft",
+   "items": [
+    {
+     "check": "Erklärt, was sich 2027 ändert",
+     "fix": "Die Reform in einfachen Worten erklären",
+     "text": "Ein Beitrag oder Absatz: Was ändert sich, ab wann, was heißt das für Schüler, die jetzt anfangen. Sachlich, ohne Versprechen."
+    },
+    {
+     "check": "Erklärt, warum sich ein Start jetzt lohnt",
+     "fix": "Eine Antwort auf „Soll ich warten?“",
+     "text": "Viele Schüler warten bis Juli 2027. Sagen Sie ehrlich, was für einen Start jetzt spricht, zum Beispiel freie Fahrstunden. Keine Preisversprechen."
+    },
+    {
+     "check": "Theorie-Angebot klar beschrieben",
+     "fix": "Ihr Theorie-Angebot sichtbar machen",
+     "text": "Fällt die Pflicht zur Präsenz, wird Ihr Theorieraum zur Entscheidung. Zeigen Sie, wie Ihre Theorie läuft und warum Schüler trotzdem kommen."
+    },
+    {
+     "check": "Preisliste aktuell und leicht zu finden",
+     "fix": "Preise auffindbar halten",
+     "text": "Mit der Reform werden Preise öffentlich vergleichbar. Halten Sie Ihre Liste aktuell und dort, wo man sie sucht. Werbung mit Preisen vorher prüfen lassen."
+    },
+    {
+     "check": "Besonderheiten herausgestellt (Simulator, LKW, Ferienkurs)",
+     "fix": "Ihre Besonderheit nach vorne",
+     "text": "Wenn Preise vergleichbar werden, zählt, was nur Sie haben: Simulator, LKW, Ferienkurse, ein bestimmter Fahrlehrer. Das gehört auf die Startseite."
+    }
+   ]
+  }
+ ],
+ "prio": [
+  "s2",
+  "g0",
+  "s4",
+  "w0",
+  "g3",
+  "s1",
+  "r1",
+  "s3",
+  "g4",
+  "w1",
+  "r0",
+  "r4",
+  "s0",
+  "g1",
+  "g2",
+  "w3",
+  "w2",
+  "r2",
+  "r3",
+  "w4"
+ ],
+ "ideas": [
+  {
+   "t": "Die schwierigste Kreuzung in {ort}",
+   "p": "Erster Satz: „Was würdest du hier machen?“ Dazu das Bild aus dem Auto, Auflösung im zweiten Teil."
+  },
+  {
+   "t": "Durchgefallen, weil …",
+   "p": "Erster Satz: „Der häufigste Fehler bei der Prüfung in {ort}.“ Ihr Fahrlehrer erklärt ihn in 20 Sekunden."
+  },
+  {
+   "t": "Wer fährt mit dir?",
+   "p": "Erster Satz: „Das ist [Name], und so läuft deine erste Fahrstunde bei uns.“ Gesicht zuerst, dann die Straße."
+  },
+  {
+   "t": "Ein Tag als Fahrlehrer bei {fs}",
+   "p": "Erster Satz: „Du willst Fahrlehrer werden? So sieht ein Tag bei uns wirklich aus.“ Für die Suche nach Personal."
+  },
+  {
+   "t": "Wer darf hier zuerst?",
+   "p": "Erster Satz: „Rechts vor links oder nicht? Schreib es in die Kommentare.“ Eine echte Situation aus {ort}."
+  },
+  {
+   "t": "Soll ich bis zur Reform warten?",
+   "p": "Erster Satz: „Die Frage hören wir gerade jeden Tag.“ Ehrliche Antwort ohne Preisversprechen."
+  }
+ ]
+}

@@ -1,8 +1,10 @@
 @title: SMBL · Marketing-Agentur aus Bayreuth für Reels, Ads und Schnitt
 @desc: SMBL macht Unternehmen in ihrer Stadt bekannt: Dashcam-Reels für Fahrschulen, Social Media für lokale Unternehmen, Ads und Videoschnitt. Gemessen in Anfragen, nicht in Likes.
 @active: start
-@extra: <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"SMBL","url":"https://www.smblmedia.com/","email":"info@smblmedia.com","areaServed":["Oberfranken","Oberpfalz","Deutschland"],"founder":{"@type":"Person","name":"Jan-Herbert Linz"},"knowsAbout":["Social Media Marketing","Meta Ads","Videoschnitt","Fahrschulmarketing"]}</script>\n
+@extra: <script type="application/ld+json">{"@context":"https://schema.org","@type":["LocalBusiness","ProfessionalService"],"@id":"https://www.smblmedia.com/#org","name":"SMBL","url":"https://www.smblmedia.com/","email":"info@smblmedia.com","image":"https://www.smblmedia.com/assets/og-image.jpg","logo":"https://www.smblmedia.com/assets/apple-touch-icon.png","description":"Marketing-Agentur aus Oberfranken: Dashcam-Reels für Fahrschulen, Social Media für lokale Unternehmen, Ads und Videoschnitt.","address":{"@type":"PostalAddress","streetAddress":"Kohlstatt 6","postalCode":"96129","addressLocality":"Strullendorf","addressRegion":"Bayern","addressCountry":"DE"},"areaServed":[{"@type":"AdministrativeArea","name":"Oberfranken"},{"@type":"AdministrativeArea","name":"Oberpfalz"},{"@type":"Country","name":"Deutschland"}],"founder":{"@type":"Person","name":"Jan-Herbert Linz"},"knowsAbout":["Social Media Marketing","Meta Ads","Videoschnitt","Fahrschulmarketing"]}</script>\n
 ---
+<!--STD:du-start-->
+<!--STD:schema-adresse-->
 <section class="hero">
   <div class="wrap hero__grid">
     <div>
@@ -181,8 +183,9 @@
 <section class="sec" aria-labelledby="h-wer">
   <div class="wrap split">
     <div class="split__media" style="max-width:460px;width:100%">
-      <div class="frame frame--43" role="img" aria-label="Platzhalter für ein Porträt von Jan-Herbert Linz">
+      <div class="frame frame--43" role="img" aria-label="Jan-Herbert Linz im Fahrschulauto">
         <div class="hud"><span>Porträt</span><span>4:5</span></div>
+        <!--STD:foto-jan--><!--FOTO:jan-fahrschulauto|Jan-Herbert Linz im Fahrschulauto-->
         <div class="frame__ph"><span>Foto folgt · Jan im Fahrschulauto oder am Schnittplatz</span></div>
       </div>
     </div>
@@ -206,7 +209,7 @@
       </div>
     </div>
     <div class="contact">
-      <form class="form" data-mailto="info@smblmedia.com" data-subject="Anfrage über smblmedia.com" data-source="Startseite" novalidate>
+      <form class="form" data-du data-mailto="info@smblmedia.com" data-subject="Anfrage über smblmedia.com" data-source="Startseite" novalidate>
         <fieldset class="fieldset" data-label="Thema">
           <legend>Worum geht's?</legend>
           <div class="chips">
@@ -224,11 +227,11 @@
         </div>
         <label class="field"><span>Unternehmen und Ort <small>(optional)</small></span><input class="input" name="firma" autocomplete="organization" data-label="Unternehmen und Ort"></label>
         <label class="field"><span>Was möchtest du erreichen? <small>(optional)</small></span><textarea class="input" name="nachricht" data-label="Nachricht"></textarea></label>
-        <label class="hp" aria-hidden="true">Bitte leer lassen<input tabindex="-1" autocomplete="off" name="website"></label>
+        <label class="hp" aria-hidden="true">Bitte leer lassen<input tabindex="-1" autocomplete="off" name="_gotcha"></label>
         <label class="consent"><input type="checkbox" required><span>Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen. Meine Angaben werden nur für die Antwort genutzt.</span></label>
         <div><button class="btn" type="submit">Nachricht vorbereiten <span class="arr" aria-hidden="true">→</span></button></div>
-        <p class="form__note">Beim Absenden öffnet sich dein Mailprogramm mit der fertigen Nachricht. Diese Seite speichert nichts.</p>
-        <p class="form__note form__ok" hidden>Dein Mailprogramm sollte sich geöffnet haben. Wenn nicht, schreib direkt an info@smblmedia.com.</p>
+        <p class="form__note" data-form-note>Beim Absenden öffnet sich dein Mailprogramm mit der fertigen Nachricht an info@smblmedia.com.</p>
+        <p class="form__note form__ok" role="status" hidden></p>
       </form>
       <div>
         <div class="box">
