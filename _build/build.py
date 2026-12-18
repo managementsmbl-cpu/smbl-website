@@ -71,7 +71,7 @@ FOOTER = '''<footer class="ftr">
     </div>
     <p class="ftr__word" aria-hidden="true">SMBL<span class="rec"></span></p>
     <div class="ftr__bot">
-      <span>© <span data-year>2026</span> SMBL · Jan-Herbert Linz</span>
+      <span>© <span data-year>2026</span> SMBL · Bayreuth</span>
       <span>Bayreuth, <span data-clock>--:--</span> Uhr · Oberfranken, Oberpfalz und remote</span>
     </div>
   </div>
@@ -168,15 +168,16 @@ def reform_check():
 </div>
 <script type="application/json" id="rc-data">{js}</script>'''
 
-FOTO = re.compile(r'<!--FOTO:([\w-]+)\|([^>]*?)-->\s*(<div class="frame__ph">.*?</div>)', re.S)
+FOTO = re.compile(r'<!--FOTO:([\w-]+)\|([^>|]*?)(?:\|(eager))?-->\s*(<div class="frame__ph">.*?</div>)', re.S)
 
 def fotos(body):
     def swap(m):
-        name, alt = m.group(1), m.group(2).strip()
+        name, alt, eager = m.group(1), m.group(2).strip(), m.group(3)
         f = ROOT / 'assets' / 'fotos' / f'{name}.jpg'
         if f.exists():
-            return f'<img src="assets/fotos/{name}.jpg" alt="{alt}" loading="lazy">'
-        return m.group(3)
+            load = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
+            return f'<img src="assets/fotos/{name}.jpg" alt="{alt}" {load}>'
+        return m.group(4)
     return FOTO.sub(swap, body)
 
 def build():
